@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flux Defender - Realistic Physics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div id="title">FLUX DEFENDER</div>
+    <div id="energy-bar-container">
+      <div id="energy-bar"></div>
+    </div>
+    <div id="energy-label">Tegangan: 0V</div>
+  </div>
+
+  <div id="info">
+    <strong>Kontrol:</strong><br/>
+    - Gerakkan <strong>mouse/touch</strong> untuk menggerakkan magnet keluar–masuk kumparan.<br/>
+    - <strong>A / D</strong> atau <strong>← / →</strong> untuk memutar meriam.<br/>
+    - <strong>Space</strong> untuk menembak (butuh tegangan tinggi).<br/><br/>
+    <strong>Realitas Fisika:</strong><br/>
+    - Gerakan cepat menghasilkan <strong>GGL</strong> tinggi.<br/>
+    - Tegangan disimpan dalam kapasitor. Menembak menguras kapasitor.<br/>
+    - Arus tinggi menciptakan gaya penolakan (Lenz) yang kuat!<br/>
+    - Kelola energi dan waktu tembakanmu secara bijak.
+  </div>
+
+  <div id="stats-panel">
+    <h3>STATISTIK</h3>
+    <div class="stat-row">
+      <span class="stat-label">Musuh dihancurkan:</span>
+      <span class="stat-value" id="score">0</span>
+    </div>
+    <div class="stat-row">
+      <span class="stat-label">Gelombang:</span>
+      <span class="stat-value" id="wave">1</span>
+    </div>
+    <div class="stat-row">
+      <span class="stat-label">HP Benteng:</span>
+      <span class="stat-value" id="base-hp">100</span>
+    </div>
+    <div id="hp-bar-container">
+      <div id="hp-bar" style="width: 100%;"></div>
+    </div>
+  </div>
+
+  <!-- Hapus elemen streak-display -->
+
+  <div id="overlay">
+    <div id="overlay-content">
+      <h1>Flux Defender</h1>
+      <p>Gerakkan magnet keluar–masuk kumparan untuk menginduksi arus dan mengisi kapasitor.</p>
+      <p>Kendalikan meriam: arahkan dan tembak musuh sebelum menyentuh benteng!</p>
+      <p class="hint">Kontrol: Mouse = magnet, A/D = arah meriam, Space = tembak.</p>
+      <button id="start-btn">Mulai / Restart</button>
+      <p class="hint">Atau tekan <strong>Space</strong> untuk mulai.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
